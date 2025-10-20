@@ -47,10 +47,11 @@ gradio*
 temp/
 .tmp/
 
-# Large model files (uncomment if you want to exclude them)
-# *.h5
-# *.zip
-# bone_frac/
+# Large model files
+*.h5
+*.zip
+bone_frac/
+bone_frac.zip
 
 # Log files
 *.log
